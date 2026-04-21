@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="mKK5TQ_R031T8cgiFm37">
+    <mxGraphModel dx="791" dy="421" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-3" edge="1" parent="1" source="5ffhYCqgaRA0uWJ1neI5-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="5ffhYCqgaRA0uWJ1neI5-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="STUDENTS" vertex="1">
+          <mxGeometry height="40" width="100" x="390" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-12" edge="1" parent="1" source="5ffhYCqgaRA0uWJ1neI5-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="5ffhYCqgaRA0uWJ1neI5-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-13" edge="1" parent="1" source="5ffhYCqgaRA0uWJ1neI5-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="5ffhYCqgaRA0uWJ1neI5-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="ADDRESS" vertex="1">
+          <mxGeometry height="40" width="100" x="390" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="STREET NAME" vertex="1">
+          <mxGeometry height="40" width="100" x="230" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="WARD" vertex="1">
+          <mxGeometry height="40" width="100" x="390" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="DISTRICT" vertex="1">
+          <mxGeometry height="40" width="100" x="554" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="5ffhYCqgaRA0uWJ1neI5-11" edge="1" parent="1" source="5ffhYCqgaRA0uWJ1neI5-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.464;entryY=-0.032;entryDx=0;entryDy=0;entryPerimeter=0;" target="5ffhYCqgaRA0uWJ1neI5-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
